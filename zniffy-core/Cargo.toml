@@ -1,0 +1,20 @@
+# zniffy-core/Cargo.toml
+
+[package]
+name = "zniffy-core"
+version = "0.1.0"
+edition = "2024"
+authors = ["Rickard Lundin <rickard@ignalina.dk>"]
+description = "core for Zniffy"
+license = "MIT"
+repository = "https://github.com/Ignalina/zniffy"
+readme = "../README.md"
+categories = ["compression", "filesystem", "data-structures"] 
+keywords = ["compression", "zstd", "parallel", "arrow",]
+
+[dependencies]
+clap = { version = "4.5.51", features = ["derive"] }
+anyhow = { version = "1.0.100" }
+#znippy-core = { version = "0.1.0" }
+
+env_logger = { version = "0.11.8" }

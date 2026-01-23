@@ -1,0 +1,9 @@
+# Root Cargo.toml
+[workspace]
+members = [
+    "zniffy-core",
+    "zniffy-cli",
+]
+resolver = "2"
+
+
