@@ -6,11 +6,11 @@ This might turn out to be an airflow-aip-93
 
 # Zniffy
 
-Change detector for S3 as a standalone:
+Change detector for S3 implemented in Rust:
 
-- Tracks **new files** and **persists which files have been consumed**
-- Executes **user-customizable processing code (UDF)**
-- Supports **data splitting and parallel processing per file type**
+- Executes user-customizable processing code (UDF)  
+- Supports data splitting and parallel processing per file type  
+- Tracks new files and persists which files have been consumed  
 
 ## Tracking Method
 - **Single strategy:** track last active partition per prefix.
