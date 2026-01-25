@@ -1,16 +1,14 @@
 # zniffy
-Change detector initially for s3 that can process the new files and or send a signal to consuming systems.
+Change detector initially for s3 that can process the new files and/or send a signal to consuming systems.
 This might turn out to be an airflow-aip-93 
-
-![ChatGPT Image Jan 15, 2026, 11_12_56 PM](https://github.com/user-attachments/assets/2ad34d51-ebd2-42e4-b9cf-88bddcd97fcb)
-
-# Zniffy
-
-Change detector for S3 implemented in Rust:
 
 - Executes user-customizable processing code (UDF)  
 - Supports data splitting and parallel processing per file type  
 - Tracks new files and persists which files have been consumed  
+
+![ChatGPT Image Jan 15, 2026, 11_12_56 PM](https://github.com/user-attachments/assets/2ad34d51-ebd2-42e4-b9cf-88bddcd97fcb)
+
+
 
 ## Tracking Method
 - **Single strategy:** track last active partition per prefix.
