@@ -2,6 +2,7 @@
 [workspace]
 members = [
     "zniffy-core",
+    "zniffy-rustfs-s3",
     "zniffy-cli",
 ]
 resolver = "2"

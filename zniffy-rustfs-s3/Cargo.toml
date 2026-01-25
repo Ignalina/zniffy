@@ -1,0 +1,23 @@
+# zniffy-cli/Cargo.toml
+
+[package]
+name = "zniffy-rustfs-s3"
+version = "0.1.0"
+edition = "2024"
+authors = ["Rickard Lundin <rickard@ignalina.dk>"]
+description = "CLI for Zniffy"
+license = "MIT"
+repository = "https://github.com/Ignalina/zniffy"
+readme = "../README.md"
+categories = ["compression", "filesystem", "data-structures"] 
+keywords = ["compression", "zstd", "parallel", "arrow",]
+
+[dependencies]
+clap = { version = "4.5.51", features = ["derive"] }
+anyhow = { version = "1.0.100" }
+#znippy-core = { version = "0.1.0" }
+zniffy-core = { path ="../zniffy-core" }
+
+env_logger = { version = "0.11.8" }
+async-trait = "0.1.89"
+bytes = "1.11.0"

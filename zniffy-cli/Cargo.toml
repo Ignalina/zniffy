@@ -17,5 +17,6 @@ clap = { version = "4.5.51", features = ["derive"] }
 anyhow = { version = "1.0.100" }
 #znippy-core = { version = "0.1.0" }
 zniffy-core = { path ="../zniffy-core" }
+zniffy-rustfs-s3 = { path ="../zniffy-rustfs-s3" }
 
 env_logger = { version = "0.11.8" }
