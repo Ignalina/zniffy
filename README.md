@@ -47,3 +47,22 @@ That would require an extra listing of s3
 - Partition comparison should respect **numeric ordering**.
 - Zniffy-core stores **last active partition per prefix** for efficient incremental scans.
 - Ensures all files are discovered without extra marker files.
+
+```mermaid
+flowchart LR
+    Z[ZnippyRoot]
+    FS[FileOperations]
+    TS[TrackingStrategy]
+    LC[LogicChunking]
+    ST[TrackerState]
+
+    Z -->|owns| FS
+    Z -->|owns many| TS
+
+    TS -->|optional| LC
+    TS -->|restore / checkpoint| ST
+
+    FS -->|read_file / read_range| DATA[(Bytes)]
+    LC -->|adjust_end| DATA
+
+    ST -->|contains / insert / remove| KV[(Key-Value Store)]
